@@ -10,9 +10,7 @@ AimSense считает сантиметры на полный оборот, п�
 
 ## Скачать
 
-**[Скачать AimSense 0.6.0](https://github.com/silevril/AimSense-Releases/releases/download/v0.6.0/AimSense_Unity_Setup_0.6.0.exe)** — актуальная версия.
-
-[Все версии](https://github.com/silevril/AimSense-Releases/releases)
+**[Скачать AimSense](https://github.com/silevril/AimSense-Releases/releases/latest)**
 
 Рядом с установщиком лежит файл `.sha256` с контрольной суммой.
 
@@ -56,7 +54,7 @@ AimSense считает сантиметры на полный оборот, п�
 
 1. Скачайте установщик актуальной версии по ссылке выше.
 2. По желанию сверьте контрольную сумму с файлом `.sha256` (PowerShell):
-   `Get-FileHash .\AimSense_Unity_Setup_0.6.0.exe -Algorithm SHA256`
+   `Get-FileHash .\AimSense_Unity_Setup_0.6.1.exe -Algorithm SHA256`
 3. Запустите установщик. Права администратора не нужны: программа ставится в `%LOCALAPPDATA%\Programs\AimSense`.
 4. Запустите AimSense из меню «Пуск» или с ярлыка на рабочем столе.
 
