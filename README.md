@@ -54,7 +54,7 @@ AimSense считает сантиметры на полный оборот, п�
 
 1. Скачайте установщик актуальной версии по ссылке выше.
 2. По желанию сверьте контрольную сумму с файлом `.sha256` (PowerShell):
-   `Get-FileHash .\AimSense_Setup_0.6.2.exe -Algorithm SHA256`
+   `Get-FileHash .\AimSense_Setup_0.6.3.exe -Algorithm SHA256`
 3. Запустите установщик. Права администратора не нужны: программа ставится в `%LOCALAPPDATA%\Programs\AimSense`.
 4. Запустите AimSense из меню «Пуск» или с ярлыка на рабочем столе.
 
